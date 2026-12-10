@@ -245,9 +245,9 @@ export default function App() {
                 </a>
 
                 <a
-                  href="/Susan-Waithira-Nyawira.pdf"
+                  href="/Susan_WaithiraNyawiraCV.pdf"
                   className="text-button"
-                  download="Susan-Waithira-Nyawira-CV.pdf">
+                  download="Susan_WaithiraNyawiraCV.pdf">
                   Download CV
                   <Download size={15} />
                 </a>
@@ -270,7 +270,7 @@ export default function App() {
 
               <div className="profile-location">
                 <span>Nairobi, Kenya</span>
-                <small>Software Engineering</small>
+                <small>Software Engineer</small>
               </div>
             </Reveal>
           </div>
@@ -298,21 +298,26 @@ export default function App() {
             <div className="about-grid">
               <Reveal delay={100} className="about-text">
                 <p>
-                  I'm a software engineering trainee with a background in
-                  Computer Science and hands-on experience building web
-                  applications, backend services and APIs.
+                  I'm a Computer Science graduate with an interest in software
+                  engineering, particularly backend development, API design and
+                  database-driven applications. I enjoy building software and
+                  understanding the engineering decisions behind it.
                 </p>
 
                 <p>
-                  I enjoy taking a problem apart, understanding how its pieces
-                  interact, and turning that understanding into software that is
-                  practical, maintainable and dependable.
+                  I approach problems by breaking them down, understanding how
+                  their components interact and translating that understanding
+                  into practical solutions. I'm interested in clean
+                  architecture, maintainability, data integrity and building
+                  systems that work reliably beyond the happy path.
                 </p>
 
                 <p>
-                  My current focus is backend engineering, APIs, databases and
-                  system design, while developing a security-conscious approach
-                  to how applications are built.
+                  My current focus is backend engineering, system design and
+                  application security. I enjoy exploring what happens beneath
+                  the interface, the logic, communication and infrastructure
+                  that keep applications running. There's always something new
+                  to build, understand or debug.
                 </p>
               </Reveal>
 
@@ -327,7 +332,7 @@ export default function App() {
 
                     <div>
                       <h3>Tracom Services Limited</h3>
-                      <p>Software Engineering Trainee</p>
+                      <p>Software Engineering Intern</p>
                     </div>
                   </div>
 
